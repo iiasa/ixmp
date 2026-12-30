@@ -17,11 +17,7 @@ updates:
   groups:
     all-actions:
       patterns: [ "*" ]
-  assignees:
-  - "glatterf42"
-  - "khaeru"
+  assignees: []
   labels:
   - "dependencies"
-  reviewers:
-  - "glatterf42"
-  - "khaeru"
+  reviewers: []
